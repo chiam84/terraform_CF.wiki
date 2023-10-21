@@ -96,6 +96,7 @@ Ensure that step 4 there is either Read or Edit permissions granted in the API t
 
 Below is a screenshot of all the permissions in the API token set up in order to run cf-terraforming.
 
+
 Some of the resources that can be exported using cf-terraforming:
 
 | Resource | Resource Scope |
@@ -149,6 +150,7 @@ cf-terraforming generate --email CLOUDFLARE_EMAIL --token CLOUDFLARE_API_TOKEN -
 
 Sample .tf file output will look like this in notepad++
 
+
 The following resources are not supported by terraform to generate or import configurations from CloudFlare:
 
 | Resource | Resource Scope |
@@ -184,6 +186,7 @@ Sample import cf-terraforming to input in CMD:
 cf-terraforming import --resource-type "cloudflare_record" --email CLOUDFLARE_EMAIL --key $CLOUDFLARE_API_KEY --zone $CLOUDFLARE_ZONE_ID
 
 An example from CMD if the import cf-terraforming is successful:
+
 
 Check in the GUI of Cloudflare if the import configuration is reflected in the new zone.
 
