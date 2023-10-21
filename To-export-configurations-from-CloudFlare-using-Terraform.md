@@ -169,10 +169,6 @@ The following resources are not supported by terraform to generate or import con
 | cloudflare_workers_kv | Account |
 | cloudflare_zone_dnssec | Zone |
 
-Exported config files from [kony-sib.dbs.com](http://kony-sib.dbs.com/):
-
-[[export files from kony-sib.zip](https://confluence.sgp.dbs.com:8443/dcifcnfl/download/attachments/549290755/export%20files%20from%20kony-sib.zip?version=1&modificationDate=1694065798563&api=v2)](https://confluence.sgp.dbs.com:8443/dcifcnfl/download/attachments/549290755/export%20files%20from%20kony-sib.zip?version=1&modificationDate=1694065798563&api=v2)
-
 Pre-requites for the import process using cf-terraforming:
 
 1. Ensure that all the config files are saved in the same directory where terraform is installed in your local folder.
